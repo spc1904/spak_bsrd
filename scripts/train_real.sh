@@ -1,0 +1,23 @@
+mpiexec -n 1 python train_diffusion_real.py \
+    --data_dir /4tb_hdd/SinglePhotonChallenge \
+    --gpu_id 0 \
+    --save_interval 2000 \
+    --diffusion_steps 1000 \
+    --image_size 800 \
+    --learn_sigma True \
+    --noise_schedule sigmoid \
+    --num_channels 64 \
+    --num_head_channels 64 \
+    --num_res_blocks 2 \
+    --resblock_updown True \
+    --use_scale_shift_norm True \
+    --use_fp16 True \
+    --burst_size 8 \
+    --frame_group_size 16 \
+    --normalize_grouped_frames True \
+    --batch_size 1 \
+    --microbatch 1 \
+    --num_cond_features 48 \
+    --channel_mult 1,1,2,2,4,4 \
+    --attention_resolutions 32,16,8 \
+    --start_step -1

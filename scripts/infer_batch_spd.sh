@@ -1,0 +1,20 @@
+python infer_batch_spd.py \
+  --model_path "/mnt/data/nidhi/BSRD/logs/bsrd-2026-08-04/bsrd-2026-04-08-18-33-18-882143/model084000.pt" \
+  --input_dir "/4tb_hdd/SinglePhotonChallenge" \
+  --image_size 800 \
+  --burst_size 8 \
+  --frame_group_size 32 \
+  --normalize_grouped_frames False \
+  --channel_mult 1,1,2,2,4,4 \
+  --attention_resolutions 32,16,8 \
+  --num_channels 64 \
+  --num_head_channels 64 \
+  --num_res_blocks 2 \
+  --resblock_updown True \
+  --use_scale_shift_norm True \
+  --num_cond_features 48 \
+  --learn_sigma True \
+  --noise_schedule sigmoid \
+  --use_fp16 True \
+  --out_dir "/4tb_hdd/SinglePhotonChallenge/bsrd_ema084000_results" \
+  --gpu_id 1
